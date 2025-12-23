@@ -3,10 +3,9 @@ using StudentManagementAPI.Models;
 using StudentManagementAPI.Services;
 
 namespace StudentManagementAPI.Controllers
-{   //@RestController
-    //@RequestMapping("/api/students")
+{   
     [ApiController]
-    [Route("api/students")]         //HttpServlet(c)
+    [Route("api/students")]         
     public class StudentController : ControllerBase           
     {
         private readonly IStudentService _service;
@@ -16,7 +15,7 @@ namespace StudentManagementAPI.Controllers
             _service = service;
         }
 
-        [HttpGet] //ResponseEntity(I)
+        [HttpGet]
         public IActionResult GetAllStudents()                       
         {
             return Ok(_service.GetAllStudents());

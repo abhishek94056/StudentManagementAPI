@@ -1,7 +1,7 @@
 using StudentManagementAPI.Models;
 
 namespace StudentManagementAPI.Repositories
-{                 //DAO Layer
+{                
     public interface IStudentRepository
     {
         List<Student> GetAll();
